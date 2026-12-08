@@ -35,7 +35,6 @@ def build_agent_executor() -> AgentExecutor:
     llm = ChatAnthropic(
         model=model_name,
         api_key=api_key,
-        temperature=0,
         max_tokens=1024,
     )
     prompt = ChatPromptTemplate.from_messages(
