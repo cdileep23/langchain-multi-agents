@@ -31,7 +31,7 @@ def build_agent_executor() -> AgentExecutor:
     if not api_key:
         raise RuntimeError("ANTHROPIC_API_KEY environment variable is required")
 
-    model_name = os.environ.get("ANTHROPIC_MODEL", "claude-sonnet-4-20250514")
+    model_name = os.environ.get("ANTHROPIC_MODEL", "claude-sonnet-5-5")
     llm = ChatAnthropic(
         model=model_name,
         api_key=api_key,
